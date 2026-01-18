@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Products | SellIt Nigeria</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/view product.css">
+     <link rel="icon" href="/assets/img/Sellit.ico">
+</head>
+<body>
+    <!-- Nigerian Flag Banner -->
+    <div class="nigeria-banner"></div>
+    
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-shopping-bag"></i>
+                <span>SellIt Nigeria</span>
+            </div>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Search for products in Nigeria...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            
+            <div class="auth-buttons">
+                <a href="/index.html" class="btn-login">Home</a>
+                <a href="/assets/html/signup.html" class="btn-signin">Login</a>
+                <a href="/assets/html/login.html" class="btn-signin">Sign In</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- Sidebar Filters -->
+        <div class="sidebar">
+            <h3>Filters</h3>
+            
+            <div class="filter-group">
+                <div class="filter-title">
+                    <span>Categories</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="filter-options">
+                    <div class="filter-option">
+                        <input type="checkbox" id="electronics">
+                        <label for="electronics">Electronics</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="fashion">
+                        <label for="fashion">Fashion & Clothing</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="home">
+                        <label for="home">Home & Kitchen</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="automotive">
+                        <label for="automotive">Automotive</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="sports">
+                        <label for="sports">Sports & Outdoors</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="books">
+                        <label for="books">Books & Stationery</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="agriculture">
+                        <label for="agriculture">Agriculture</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="local">
+                        <label for="local">Local Crafts</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <div class="filter-title">
+                    <span>Price Range (₦)</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="price-range">
+                    <input type="number" placeholder="Min" min="0">
+                    <input type="number" placeholder="Max" min="0">
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <div class="filter-title">
+                    <span>Condition</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="filter-options">
+                    <div class="filter-option">
+                        <input type="checkbox" id="new">
+                        <label for="new">New</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="used">
+                        <label for="used">Used</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <div class="filter-title">
+                    <span>Location</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="filter-options">
+                    <div class="filter-option">
+                        <input type="checkbox" id="lagos">
+                        <label for="lagos">Lagos</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="abuja">
+                        <label for="abuja">Abuja</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="kano">
+                        <label for="kano">Kano</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="port-harcourt">
+                        <label for="port-harcourt">Port Harcourt</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="nationwide">
+                        <label for="nationwide">Nationwide Delivery</label>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="apply-filters">Apply Filters</button>
+        </div>
+        
+        <!-- Product Grid -->
+        <div class="product-grid-container">
+            <div class="sort-options">
+                <h2>Popular Products in Nigeria</h2>
+                <div class="sort-by">
+                    <label for="sort-select">Sort by: </label>
+                    <select id="sort-select">
+                        <option>Recommended</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Top Rated</option>
+                        <option>Newest</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Wireless Headphones">
+                        <span class="product-badge">New</span>
+                        <button class="wishlist-btn" data-product-id="1">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Premium Wireless Headphones</h3>
+                        <p class="product-description">Noise-cancelling, 30hr battery life, perfect for Lagos traffic.</p>
+                        <div class="product-price">₦45,000</div>
+                        <div class="product-actions">
+                            <button class="btn-add-to-cart" data-product-id="1">Add to Cart</button>
+                            <button class="btn-quick-view"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Smart Watch">
+                        <span class="product-badge">Sale</span>
+                        <button class="wishlist-btn" data-product-id="2">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Smart Fitness Watch</h3>
+                        <p class="product-description">Track your workouts and health metrics anywhere in Nigeria.</p>
+                        <div class="product-price">₦68,500</div>
+                        <div class="product-actions">
+                            <button class="btn-add-to-cart" data-product-id="2">Add to Cart</button>
+                            <button class="btn-quick-view"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Camera">
+                        <button class="wishlist-btn" data-product-id="3">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Professional DSLR Camera</h3>
+                        <p class="product-description">Capture Nigeria's beautiful landscapes and events in stunning detail.</p>
+                        <div class="product-price">₦210,000</div>
+                        <div class="product-actions">
+                            <button class="btn-add-to-cart" data-product-id="3">Add to Cart</button>
+                            <button class="btn-quick-view"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Bluetooth Speaker">
+                        <span class="product-badge">Top Seller</span>
+                        <button class="wishlist-btn" data-product-id="4">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Portable Bluetooth Speaker</h3>
+                        <p class="product-description">Waterproof speaker perfect for beach parties and outdoor events.</p>
+                        <div class="product-price">₦27,500</div>
+                        <div class="product-actions">
+                            <button class="btn-add-to-cart" data-product-id="4">Add to Cart</button>
+                            <button class="btn-quick-view"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Laptop">
+                        <button class="wishlist-btn" data-product-id="5">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Ultra-Thin Laptop</h3>
+                        <p class="product-description">Lightweight design with 16GB RAM, perfect for students and professionals.</p>
+                        <div class="product-price">₦450,000</div>
+                        <div class="product-actions">
+                            <button class="btn-add-to-cart" data-product-id="5">Add to Cart</button>
+                            <button class="btn-quick-view"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Gaming Console">
+                        <span class="product-badge">New</span>
+                        <button class="wishlist-btn" data-product-id="6">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Next-Gen Gaming Console</h3>
+                        <p class="product-description">4K gaming experience with 1TB storage, includes 2 controllers.</p>
+                        <div class="product-price">₦175,000</div>
+                        <div class="product-actions">
+                            <button class="btn-add-to-cart" data-product-id="6">Add to Cart</button>
+                            <button class="btn-quick-view"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 7 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1585155770447-2f66e2a397b5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Generator">
+                        <button class="wishlist-btn" data-product-id="7">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">2.5KVA Inverter Generator</h3>
+                        <p class="product-description">Quiet inverter generator for homes and small businesses in Nigeria.</p>
+                        <div class="product-price">₦185,000</div>
+                        <div class="product-actions">
+                            <button class="btn-add-to-cart" data-product-id="7">Add to Cart</button>
+                            <button class="btn-quick-view"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Traditional Fabric">
+                        <span class="product-badge">Local Craft</span>
+                        <button class="wishlist-btn" data-product-id="8">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Authentic Ankara Fabric</h3>
+                        <p class="product-description">High-quality 6-yard Ankara fabric for traditional outfits.</p>
+                        <div class="product-price">₦8,500</div>
+                        <div class="product-actions">
+                            <button class="btn-add-to-cart" data-product-id="8">Add to Cart</button>
+                            <button class="btn-quick-view"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>SellIt Nigeria</h3>
+                <p>Nigeria's trusted marketplace for buying and selling new and used items. Connecting buyers and sellers across all 36 states.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Sell an Item</a></li>
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Help Center</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>For Sellers</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Seller Dashboard</a></li>
+                    <li><a href="#">List an Item</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Seller Protection</a></li>
+                    <li><a href="#">Success Stories</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <ul class="footer-links">
+          <li><i class="fas fa-phone"></i> +2348 6036 8315</li>
+                    <li><i class="fas fa-envelope"></i> sellit9@gmail.com</li>
+                    <li><i class="fas fa-clock"></i> Mon-Sat: 8AM - 8PM WAT</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2026 SellIt Nigeria. All rights reserved. </p>
+        </div>
+    </footer>
+   <script src="/assets/js/view product.js"></script>
+</body>
+</html>

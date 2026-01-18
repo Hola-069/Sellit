@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Seller Account | SellIt</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/signup.css">
+ 
+</head>
+<body>
+    <div class="container">
+        <!-- Left Panel - Information -->
+        <div class="left-panel">
+            <div class="logo">
+                <i class="fas fa-shopping-bag"></i>
+                <span>SellIt</span>
+            </div>
+            
+            <h1 class="panel-title">Start Selling Today</h1>
+            <p class="panel-subtitle">Join thousands of sellers who trust SellIt to grow their business. Create your seller account in minutes.</p>
+            
+            <ul class="benefits">
+                <li>
+                    <i class="fas fa-check"></i>
+                    <span>Reach millions of buyers worldwide</span>
+                </li>
+                <li>
+                    <i class="fas fa-check"></i>
+                    <span>Low commission rates starting at 5%</span>
+                </li>
+                <li>
+                    <i class="fas fa-check"></i>
+                    <span>Secure payment processing</span>
+                </li>
+                <li>
+                    <i class="fas fa-check"></i>
+                    <span>24/7 seller support</span>
+                </li>
+                <li>
+                    <i class="fas fa-check"></i>
+                    <span>Advanced analytics dashboard</span>
+                </li>
+            </ul>
+        </div>
+        
+        <!-- Right Panel - Form -->
+        <div class="right-panel">
+            <div class="logo">
+                <i class="fas fa-shopping-bag"></i>
+                <span>SellIt</span>
+            </div>
+            
+            <h2 class="panel-title">Create Buyer Account</h2>
+            
+            <div class="form-container">
+                <div class="form-group">
+                    <label for="business-name">Business Name *</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-store"></i>
+                        <input type="text" id="business-name" class="form-control" placeholder="Enter your business name">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="email" class="form-control" placeholder="Enter your email">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password *</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="password" class="form-control" placeholder="Create a password">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password *</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="confirm-password" class="form-control" placeholder="Confirm your password">
+                    </div>
+                </div>
+                
+       <div class="account-type-buttons" role="radiogroup" aria-label="Account Type">
+        <input type="radio" class="account-type-input" id="seller" name="account-type" value="seller" checked>
+        <label for="seller" class="account-type-btn">
+            <i class="fas fa-store"></i> Seller
+        </label>
+        <input type="radio" class="account-type-input" id="buyer" name="account-type" value="buyer">
+        <label for="buyer" class="account-type-btn">
+            <i class="fas fa-shopping-cart"></i> Buyer
+        </label>
+    </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms" class="terms-text">
+                        I agree to the <a href="/assets/html/agreement.html">Terms of Service</a> and <a href="/assets/html/agreement.html">Privacy Policy</a>. 
+                        I understand that SellIt may send me marketing communications which I can opt out of at any time.
+                    </label>
+                </div>
+                
+                <button class="btn btn-primary" id="signup-btn">Create Seller Account</button>
+                
+                <div class="divider">
+                    <span>or continue with</span>
+                </div>
+                
+                <div class="social-login">
+                    <button class="social-btn facebook">
+                        <i class="fab fa-facebook-f"></i>
+                        Facebook
+                    </button>
+                    <button class="social-btn google">
+                        <i class="fab fa-google"></i>
+                        Google
+                    </button>
+                    <button class="social-btn apple">
+                        <i class="fab fa-apple"></i>
+                        Apple
+                    </button>
+                </div>
+                
+                <div class="login-link">
+                    Already have an account? <a href="/assets/html/login.html">Log in here</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+ <script src="/assets/js/signup.js"></script>
+</body>
+</html>
